@@ -10,12 +10,14 @@ A new useful skill is added here regularly. Each skill is a single `SKILL.md` fi
 | --- | --- |
 | [client-website-builder](skills/client-website-builder/SKILL.md) | Turns a vague client request ("make me a website") into a complete, professional website plan and build: brief, pages, sections, copy, SEO basics and a launch checklist. |
 
+| [website-seo-audit](skills/website-seo-audit/SKILL.md) | Audits any website for the SEO problems that stop it showing on Google — indexability, titles, meta descriptions, headings, speed, mobile and trust signals — and returns prioritised fixes with the exact rewritten text. |
+
 ## How to install
 
 **Claude Code**
 ```bash
 mkdir -p ~/.claude/skills
-cp -r skills/client-website-builder ~/.claude/skills/
+cp -r skills/<skill-name> ~/.claude/skills/   # e.g. skills/website-seo-audit
 ```
 
 **Antigravity / other agent IDEs**
