@@ -12,6 +12,8 @@ A new useful skill is added here regularly. Each skill is a single `SKILL.md` fi
 
 | [website-seo-audit](skills/website-seo-audit/SKILL.md) | Audits any website for the SEO problems that stop it showing on Google — indexability, titles, meta descriptions, headings, speed, mobile and trust signals — and returns prioritised fixes with the exact rewritten text. |
 
+| [responsive-ui-check](skills/responsive-ui-check/SKILL.md) | Checks any website at real phone, tablet and desktop widths for overflow, broken navigation, small tap targets and unreadable text, and returns prioritised fixes with the exact CSS. |
+
 ## How to install
 
 **Claude Code**
