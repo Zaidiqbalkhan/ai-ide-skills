@@ -25,6 +25,16 @@ Every skill here is a complete solution, not a name-only prompt: when to use it,
 
 Works for any type of website or web app — booking systems, dashboards, stores, portfolios, client sites — in any technology.
 
+## Starter kit — copy-paste templates
+
+Templates that pair with the flagship skill — copy one, fill it in, hand it to your AI IDE. Full guide: [starter-kit/README.md](starter-kit/README.md)
+
+- [Product brief](starter-kit/templates/product-brief.md) — goal, users, MVP scope and success criteria before any code.
+- [Design direction](starter-kit/templates/design-direction.md) — category research, palette, typography and anti-slop rules for one product.
+- [Token checkpoint](starter-kit/templates/token-checkpoint.md) — session notes so long builds don't burn tokens re-explaining context.
+- [Launch checklist](starter-kit/templates/launch-checklist.md) — testing, SEO, deployment and handover checks before you ship.
+- [Filled example](starter-kit/examples/clinic-booking-brief.md) — a complete product brief for a clinic booking site, filled in end to end.
+
 ## Focused companion skills
 
 Deep, single-purpose skills that pair with the flagship:
