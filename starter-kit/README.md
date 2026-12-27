@@ -10,6 +10,7 @@ Copy-paste templates that turn the [professional-product-builder](../skills/prof
 | [Design direction](templates/design-direction.md) | After researching the category — identity, tokens, components, anti-slop checks |
 | [Token checkpoint](templates/token-checkpoint.md) | During the build — keep context small, resume without regenerating |
 | [Launch checklist](templates/launch-checklist.md) | Before sharing — flows, mobile, console, SEO, deploy, honest limits |
+| [Database rollback & backup checklist](templates/database-rollback-backup-checklist.md) | Before any production DELETE, UPDATE or migration — SELECT first, transactions, tested backups, the way back |
 
 ## Filled example
 
