@@ -11,6 +11,7 @@ Copy-paste templates that turn the [professional-product-builder](../skills/prof
 | [Token checkpoint](templates/token-checkpoint.md) | During the build — keep context small, resume without regenerating |
 | [Launch checklist](templates/launch-checklist.md) | Before sharing — flows, mobile, console, SEO, deploy, honest limits |
 | [Database rollback & backup checklist](templates/database-rollback-backup-checklist.md) | Before any production DELETE, UPDATE or migration — SELECT first, transactions, tested backups, the way back |
+| ["Works on my machine" environment checklist](templates/works-on-my-machine-checklist.md) | Before demo, deploy or client handover — pinned runtime, documented env vars, no hardcoded localhost, migrations in deploy, clean-machine test |
 
 ## Filled example
 
